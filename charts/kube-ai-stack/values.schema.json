@@ -309,6 +309,10 @@
                 "description": "Optional raw probe spec (startupProbe / readinessProbe / livenessProbe). Rendered verbatim via toYaml. When present, it fully replaces the default probes."
               }
             }
+          },
+          "model_info": {
+            "type": "object",
+            "description": "Optional LiteLLM model_info for this model's model_list entry, rendered verbatim (e.g. {mode: embedding} so LiteLLM /health probes the deployment with the matching call type)."
           }
         },
         "required": [
